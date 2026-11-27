@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #FAFAFB;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F3F4F6;
+  --ink-primary: #111827;
+  --ink-secondary: #4B5563;
+  --ink-muted: #6B7280;
+  --accent-forge: #2563EB;
+  --accent-forge-hover: #1D4ED8;
+  --accent-forge-soft: #EFF6FF;
+  --accent-signal: #B45309;
+  --accent-signal-soft: #FFFBEB;
+  --accent-ok: #059669;
+  --accent-ok-soft: #ECFDF5;
+  --accent-danger: #DC2626;
+  --accent-danger-soft: #FEF2F2;
+  --line-hairline: #ECEEF2;
+  --line-strong: #D1D5DB;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-subtle: var(--bg-subtle);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-forge: var(--accent-forge);
+  --color-forge-hover: var(--accent-forge-hover);
+  --color-forge-soft: var(--accent-forge-soft);
+  --color-signal: var(--accent-signal);
+  --color-signal-soft: var(--accent-signal-soft);
+  --color-ok: var(--accent-ok);
+  --color-ok-soft: var(--accent-ok-soft);
+  --color-danger: var(--accent-danger);
+  --color-danger-soft: var(--accent-danger-soft);
+  --color-hairline: var(--line-hairline);
+  --color-strong: var(--line-strong);
+  --font-display: var(--font-display-sans), system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-body-sans), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-body-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display-sans), var(--font-body-sans), system-ui, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-forge);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
