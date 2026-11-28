@@ -1,1 +1,19 @@
-node_modules
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Next.js build output
+.next/
+web/.next/
+web/out/
+web/tsconfig.tsbuildinfo
+
+# Local env files
+.env
+.env.local
+web/.env
+web/.env.local
+
+# OS & temporary files
+.DS_Store
+.playwright-mcp/

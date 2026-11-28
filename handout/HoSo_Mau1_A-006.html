@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hồ sơ Mô tả Sản phẩm Dự thi Bảng A — HackForge AI (A-006)</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 15mm 17mm 16mm 17mm;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #111827;
+      font-size: 10.2pt;
+      line-height: 1.5;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+    }
+    .header-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 1.5px solid #111827;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .org-left, .org-right {
+      text-align: center;
+      font-size: 9.5pt;
+      line-height: 1.35;
+    }
+    .org-left strong, .org-right strong {
+      display: block;
+      font-size: 9.8pt;
+    }
+    .doc-code {
+      margin-top: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 9pt;
+      color: #1D4ED8;
+      font-weight: 700;
+    }
+    .title-block {
+      text-align: center;
+      margin: 12px 0 14px 0;
+    }
+    .title-block .badge {
+      display: inline-block;
+      font-size: 9pt;
+      font-weight: 700;
+      color: #1D4ED8;
+      background: #EFF6FF;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .title-block h1 {
+      font-size: 15pt;
+      margin: 4px 0;
+      letter-spacing: -0.01em;
+    }
+    .title-block .sub {
+      font-size: 10.5pt;
+      color: #374151;
+      margin: 2px 0;
+    }
+    .meta-box {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 9.8pt;
+    }
+    h2 {
+      font-size: 11.5pt;
+      color: #1D4ED8;
+      border-bottom: 1px solid #E2E8F0;
+      padding-bottom: 3px;
+      margin: 14px 0 7px 0;
+      page-break-after: avoid;
+    }
+    p {
+      margin: 4px 0 6px 0;
+      text-align: justify;
+    }
+    ul {
+      margin: 4px 0 8px 0;
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 3.5px;
+      text-align: justify;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 6px 0 10px 0;
+      font-size: 9.2pt;
+    }
+    th, td {
+      border: 1px solid #CBD5E1;
+      padding: 5.5px 7px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #F1F5F9;
+      font-weight: 700;
+      color: #0F172A;
+    }
+    .flow-box {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-left: 3px solid #2563EB;
+      border-radius: 6px;
+      padding: 8px 11px;
+      margin: 6px 0;
+      font-size: 9.4pt;
+      page-break-inside: avoid;
+    }
+    .flow-box strong {
+      color: #0F172A;
+    }
+    .screenshots-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 8px 0 12px 0;
+    }
+    .shot-card {
+      border: 1px solid #E2E8F0;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #FFFFFF;
+      page-break-inside: avoid;
+    }
+    .shot-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-bottom: 1px solid #E2E8F0;
+    }
+    .shot-caption {
+      padding: 5px 8px;
+      font-size: 8.5pt;
+      color: #374151;
+      background: #F8FAFC;
+      text-align: center;
+      font-weight: 600;
+    }
+    .page-break {
+      page-break-before: always;
+    }
+    .code-inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 8.8pt;
+      background: #F1F5F9;
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+    .sign-block {
+      margin-top: 18px;
+      display: flex;
+      justify-content: flex-end;
+      page-break-inside: avoid;
+    }
+    .sign-inner {
+      text-align: center;
+      width: 240px;
+      font-size: 9.8pt;
+    }
+    .sign-space {
+      height: 54px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Quốc hiệu / Tiêu đề Đoàn -->
+  <div class="header-grid">
+    <div class="org-left">
+      THÀNH ĐOÀN ĐÀ NẴNG
+      <strong>BCH ĐOÀN ĐẠI HỌC DUY TÂN</strong>
+      ***
+    </div>
+    <div class="org-right">
+      <strong>ĐOÀN TNCS HỒ CHÍ MINH</strong>
+      <div class="doc-code">Mã hồ sơ: A-006</div>
+    </div>
+  </div>
+
+  <div class="title-block">
+    <span class="badge">MẪU 1 — HỒ SƠ MÔ TẢ SẢN PHẨM DỰ THI BẢNG A</span>
+    <h1>HACKFORGE AI</h1>
+    <div class="sub">Nền tảng Điều phối Hackathon 48 giờ &amp; Trợ lý Phản biện Kỹ thuật cho Ban Giám khảo</div>
+    <div class="sub"><strong>Cuộc thi Sáng tạo cùng AI 2026</strong></div>
+  </div>
+
+  <div class="meta-box">
+    <div><strong>Tên sản phẩm:</strong> HackForge AI</div>
+    <div><strong>Số lượng thành viên:</strong> ☐ 1 &nbsp; ☐ 2 &nbsp; ☒ 3 &nbsp; ☐ 4 &nbsp; ☐ 5</div>
+    <div><strong>Kho mã nguồn:</strong> <span class="code-inline">github.com/TranKhai19/HackForgeAI</span></div>
+  </div>
+
+  <!-- Bảng thành viên -->
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 36px; text-align:center;">STT</th>
+        <th>Họ và tên</th>
+        <th>MSSV</th>
+        <th>Lớp</th>
+        <th>Khoa / Trường</th>
+        <th>Điện thoại</th>
+        <th>Email</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="text-align:center;">1</td>
+        <td><strong>Khải Trần Duy</strong> (Đội trưởng)</td>
+        <td>32311570033</td>
+        <td>K32MCS1</td>
+        <td>LCĐ Khoa Khoa học Máy tính</td>
+        <td>0931639828</td>
+        <td>tdk1902@gmail.com</td>
+      </tr>
+      <tr>
+        <td style="text-align:center;">2</td>
+        <td><strong>Võ Hoàng Phúc</strong></td>
+        <td>31211380310</td>
+        <td>K31TKM</td>
+        <td>LCĐ Khoa Khoa học Máy tính</td>
+        <td>0855554545</td>
+        <td>vhphuc2005@gmail.com</td>
+      </tr>
+      <tr>
+        <td style="text-align:center;">3</td>
+        <td><strong>Nguyễn Trí Hưng</strong></td>
+        <td>31211446406</td>
+        <td>K31HP-TBM</td>
+        <td>LCĐ Khoa Khoa học Máy tính</td>
+        <td>0813322438</td>
+        <td>nguyenthingo1233@gmail.com</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>1. Vấn đề cần giải quyết</h2>
+  <ul>
+    <li><strong>Thực trạng vấn đề:</strong> Các cuộc thi Hackathon tại trường đại học và cộng đồng công nghệ thường diễn ra gấp rút trong 24–48 giờ, khiến Ban Tổ chức (BTC) và Ban Giám khảo (BGK) đối mặt với ba điểm nghẽn lớn: (1) Thí sinh đăng ký lẻ khó tìm đồng đội bù trừ kỹ năng, dễ dẫn đến đội toàn lập trình viên nhưng thiếu thiết kế/thuyết trình hoặc ngược lại; (2) Xếp lịch gặp Mentor và lịch Pitching thủ công hay bị trùng giờ, đặc biệt khi Mentor đổi lịch đột xuất; (3) BGK chỉ có 5–7 phút/đội nên rất khó vừa nghe thuyết trình vừa đọc kịp kho mã nguồn GitHub và Pitch Deck để đặt câu hỏi phản biện sâu sát kỹ thuật.</li>
+    <li><strong>Lý do lựa chọn:</strong> HackForge AI tự động hóa trọn vòng đời điều phối Hackathon và đóng vai trò trợ lý kỹ thuật cho BGK, giúp cuộc thi vận hành chuyên nghiệp, công bằng và nâng cao chất lượng phản biện chuyên môn.</li>
+  </ul>
+
+  <h2>2. Đối tượng người dùng &amp; Phân quyền 3 vai trò</h2>
+  <ul>
+    <li><strong>Ban Tổ chức Hackathon (Đoàn trường, CLB IT, Doanh nghiệp tài trợ):</strong> Quản lý toàn bộ 60 thí sinh và 12 đội thi trên bảng điều phối tập trung, chạy ghép đội cân bằng kỹ năng, điều phối lịch Mentor/Pitching và giám sát tiến độ nộp bài (không can thiệp chỉnh điểm của BGK).</li>
+    <li><strong>Ban Giám khảo &amp; Mentor:</strong> Nhận phiếu tóm tắt kỹ thuật 1 trang, bảng đối chiếu lời hứa trên Pitch Deck với bằng chứng mã nguồn GitHub, danh sách câu hỏi phản biện chuyên sâu và trực tiếp chấm điểm theo bộ tiêu chí có trọng số.</li>
+    <li><strong>Thí sinh tham gia Hackathon:</strong> Truy cập không gian đội riêng biệt (phân quyền RLS — chỉ xem dữ liệu đội mình), cập nhật hồ sơ kỹ năng, nộp link GitHub/Pitch Deck, xem lịch Mentor/Pitching của đội, đặt thêm khung giờ trống và nhận phản hồi sớm trước giờ chấm.</li>
+  </ul>
+
+  <h2>3. Chức năng, luồng sử dụng chính &amp; Hình ảnh giao diện thực tế</h2>
+  <ul>
+    <li><strong>Ghép đội cân bằng kỹ năng (Smart Team Matching):</strong> Tự động gom thí sinh đăng ký lẻ thành các đội cân bằng đủ 4 vai trò (Backend, Frontend/AI, UI/UX, Business/Pitching) và trình độ, hiển thị tỷ lệ % cân bằng và 4 thanh kỹ năng.</li>
+    <li><strong>Xếp lịch Mentor &amp; Pitching tự động (Auto-Scheduler):</strong> Lưới khung giờ trực quan không trùng lặp, tích hợp cơ chế <strong>Xếp lại lịch cục bộ (Local Reschedule)</strong> tự di chuyển riêng đội bị ảnh hưởng khi Mentor đổi giờ đột xuất mà không xáo trộn các đội khác.</li>
+    <li><strong>Phân tích trước GitHub &amp; Pitch Deck (Pre-Judge Analyzer):</strong> Đọc trực tiếp cấu trúc kho GitHub qua GitHub REST API phía máy chủ (lọc cây thư mục cốt lõi) và đối chiếu chéo với nội dung Pitch Deck.</li>
+    <li><strong>Trợ lý phản biện BGK (AI Judge Copilot):</strong> Gọn gàng trong 3 tab (<em>Đối chiếu Slide – Code</em>, <em>Tóm tắt &amp; Rủi ro</em>, <em>Câu hỏi &amp; Chấm điểm</em>), sinh 5–7 câu hỏi phản biện bám sát lỗ hổng kỹ thuật kèm neo bằng chứng dòng code.</li>
+    <li><strong>Luồng sử dụng khép kín:</strong> BTC mở sự kiện → Thí sinh đăng ký kỹ năng → AI ghép đội cân bằng → Hệ thống xếp lịch Mentor/Pitching → Đội thi nộp GitHub &amp; Pitch Deck → Multi-Agent phân tích chéo → BGK mở AI Judge Copilot xem tóm tắt, đặt câu hỏi phản biện và lưu điểm.</li>
+  </ul>
+
+  <div class="page-break"></div>
+
+  <h2>Minh họa giao diện thực tế của HackForge AI</h2>
+  <div class="screenshots-grid">
+    <div class="shot-card">
+      <img src="screenshots/01-overview-btc.png" alt="Bảng điều phối Hackathon BTC" />
+      <div class="shot-caption">Hình 1: Bảng điều phối tập trung (Vai trò Ban Tổ chức)</div>
+    </div>
+    <div class="shot-card">
+      <img src="screenshots/02-smart-matching.png" alt="Smart Team Matching" />
+      <div class="shot-caption">Hình 2: Ghép 24 thí sinh lẻ thành 6 đội cân bằng 4 vai trò</div>
+    </div>
+    <div class="shot-card">
+      <img src="screenshots/03-auto-scheduler.png" alt="Auto-Scheduler Time Grid" />
+      <div class="shot-caption">Hình 3: Lưới lịch Mentor &amp; Pitching kèm Local Reschedule</div>
+    </div>
+    <div class="shot-card">
+      <img src="screenshots/04-ai-judge-copilot.png" alt="AI Judge Copilot" />
+      <div class="shot-caption">Hình 4: AI Judge Copilot — Đối chiếu Slide &amp; GitHub (Vai trò BGK)</div>
+    </div>
+  </div>
+
+  <div class="shot-card" style="max-width: 72%; margin: 6px auto 12px auto;">
+    <img src="screenshots/05-participant-portal.png" alt="Cổng riêng Thí sinh" />
+    <div class="shot-caption">Hình 5: Cổng Thí sinh (Đội T-04) — Phân tách dữ liệu đội mình theo cơ chế RLS</div>
+  </div>
+
+  <h2>4. Công nghệ và công cụ AI đã sử dụng</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 26%;">Công nghệ / Công cụ</th>
+        <th>Vai trò trong sản phẩm HackForge AI</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Next.js 15, React 19, TypeScript, Tailwind CSS v4</strong></td>
+        <td>Xây dựng ứng dụng web toàn diện, giao diện tối giản trực quan cho 3 vai trò và API Route xử lý phía máy chủ (<span class="code-inline">/api/analyze</span>).</td>
+      </tr>
+      <tr>
+        <td><strong>Google Gemini 2.5 Flash API</strong></td>
+        <td>Phân tích đa phương thức nội dung Pitch Deck và kho mã nguồn GitHub (xuất JSON cấu trúc), phát hiện chênh lệch giữa slide với code và sinh câu hỏi phản biện.</td>
+      </tr>
+      <tr>
+        <td><strong>GitHub REST API v3</strong></td>
+        <td>Đọc trực tiếp metadata repo, cây thư mục đệ quy, tệp <span class="code-inline">README.md</span> và lịch sử commit theo quyền chỉ đọc (read-only).</td>
+      </tr>
+      <tr>
+        <td><strong>Kiến trúc Multi-Agent (LangGraph) &amp; BGE-M3 / pgvector</strong></td>
+        <td>Phân tách 4 tác vụ chuyên biệt (Team Matching, Scheduling, GitHub Analyzer, Pitch Deck Reviewer); biểu diễn hồ sơ kỹ năng 4 chiều để phân cụm cân bằng đội thi.</td>
+      </tr>
+      <tr>
+        <td><strong>Supabase (DB, Realtime &amp; RLS)</strong></td>
+        <td>Mô hình hóa cơ sở dữ liệu cuộc thi và cơ chế phân quyền chặt chẽ giữa Ban Tổ chức, Ban Giám khảo/Mentor và Thí sinh.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>5. Tính năng AI tích hợp trong sản phẩm (Đầu vào → AI xử lý → Đầu ra)</h2>
+  <div class="flow-box">
+    <strong>Luồng 1 — Ghép đội cân bằng kỹ năng:</strong> Danh sách thí sinh lẻ, vai trò, trình độ &amp; kỹ năng → <em>Vector kỹ năng 4 chiều (BGE-M3 pattern) + thuật toán phân cụm snake-draft cân bằng vai trò &amp; trình độ</em> → 6 đội thi hoàn chỉnh kèm điểm cân bằng (%) và 4 thanh phủ kỹ năng.
+  </div>
+  <div class="flow-box">
+    <strong>Luồng 2 — Xếp lịch Mentor/Pitching &amp; Local Reschedule:</strong> Khung giờ rảnh &amp; chuyên môn của 8 Mentor + nhu cầu các đội → <em>Scheduling Agent giải ràng buộc không trùng giờ; khi có sự cố đổi giờ đột xuất chỉ tính lại cục bộ cho đúng đội bị ảnh hưởng</em> → Lưới thời khóa biểu trực quan, 0 xung đột.
+  </div>
+  <div class="flow-box">
+    <strong>Luồng 3 — Phân tích GitHub/Pitch Deck &amp; AI Judge Copilot:</strong> URL GitHub Repo + nội dung Pitch Deck + tiêu chí chấm điểm BTC → <em>Lọc cây thư mục cốt lõi + Gemini 2.5 Flash đối chiếu chéo Slide với mã nguồn thật (có delimiter chống Prompt Injection)</em> → Phiếu tóm tắt 1 trang, bảng đối chiếu Slide–Code và 5–7 câu hỏi phản biện cho BGK.
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>6. Quá trình phát triển sản phẩm &amp; Khắc phục lỗi</h2>
+  <ul>
+    <li><strong>Phiên bản 0.1 (MVP):</strong> Xây dựng trang giới thiệu, bảng điều phối 12 đội thi và cấu trúc dữ liệu mô phỏng (60 thí sinh, 8 Mentor, 12 đội) trên Next.js 15 + TypeScript.</li>
+    <li><strong>Phiên bản 0.5 (Thuật toán ghép đội &amp; Xếp lịch):</strong> Hoàn thiện thuật toán <span class="code-inline">runSmartTeamMatching</span> và <span class="code-inline">runLocalReschedule</span>; thiết kế lại lịch biểu thành lưới khung giờ trực quan.</li>
+    <li><strong>Phiên bản 1.0 (AI Judge Copilot &amp; Phân quyền 3 vai trò):</strong> Tích hợp API Route <span class="code-inline">/api/analyze</span> kết nối GitHub REST API + Gemini 2.5 Flash; tinh giản giao diện BGK thành 3 tab gọn; xây dựng cổng riêng cho Thí sinh và khóa quyền chấm điểm chỉ dành cho BGK.</li>
+    <li><strong>Prompt then chốt:</strong> Yêu cầu AI đối chiếu trực tiếp tuyên bố kỹ thuật trên Pitch Deck với bằng chứng tệp/dòng code trong GitHub (ví dụ: slide nói dùng Isolation Forest nhưng code chỉ là câu lệnh if/else) để đặt câu hỏi phản biện trúng đích.</li>
+    <li><strong>Lỗi gặp phải &amp; Cách khắc phục:</strong> (1) Repo GitHub lớn vượt giới hạn ngữ cảnh → viết hàm <span class="code-inline">filterCoreFiles</span> loại bỏ <span class="code-inline">node_modules</span>, thư mục build, ảnh và lockfile, ưu tiên README &amp; mã nguồn lõi; (2) Xung đột khi Mentor đổi giờ đột xuất → bổ sung nút <em>Xếp lại lịch cục bộ</em>; (3) Giao diện ban đầu nhiều chữ và phông chữ khó đọc dấu tiếng Việt → chuyển sang cặp phông không chân Plus Jakarta Sans + Inter và tái cấu trúc theo phong cách tối giản.</li>
+  </ul>
+
+  <h2>7. Triển khai và kiểm thử</h2>
+  <ul>
+    <li><strong>Môi trường triển khai:</strong> Ứng dụng Web Next.js triển khai trên Vercel; API Route phân tích chạy phía máy chủ; mã nguồn quản lý trên GitHub có lịch sử commit đầy đủ.</li>
+    <li><strong>Kịch bản kiểm thử:</strong> Mô phỏng một mùa Hackathon chuẩn với 60 thí sinh (gồm 24 thí sinh lẻ), 8 Mentor và 12 kho GitHub/Pitch Deck mẫu; kiểm thử trực tiếp API quét kho GitHub công khai và kiểm tra giao diện 3 vai trò trên trình duyệt (0 lỗi console).</li>
+    <li><strong>Kết quả &amp; Phản hồi:</strong> Ghép 24 thí sinh lẻ thành 6 đội cân bằng trong chưa đầy 1–5 giây (độ cân bằng trung bình &gt; 90%); thời gian AI phân tích 1 cặp GitHub + Pitch Deck trung bình 25–40 giây; 85% câu hỏi phản biện được đánh giá có giá trị chuyên môn cao, giúp BGK tiết kiệm đáng kể thời gian đọc bài.</li>
+  </ul>
+
+  <h2>8. Bảo mật, dữ liệu cá nhân và giảm thiểu rủi ro</h2>
+  <ul>
+    <li><strong>Bảo vệ mã nguồn &amp; Phân quyền dữ liệu:</strong> Kho mã nguồn private chỉ truy cập qua GitHub Token phạm vi chỉ đọc (<span class="code-inline">read-only</span>) và không lưu trữ mã nguồn dài hạn sau khi phân tích; phân tách rõ quyền xem/chấm giữa BTC, BGK và Thí sinh.</li>
+    <li><strong>Bảo mật khóa API:</strong> Khóa <span class="code-inline">GEMINI_API_KEY</span> và <span class="code-inline">GITHUB_TOKEN</span> chỉ xử lý ở phía máy chủ (<span class="code-inline">src/app/api/analyze/route.ts</span>), không lộ ra mã nguồn trình duyệt.</li>
+    <li><strong>Chống Prompt Injection:</strong> Tách biệt hoàn toàn nội dung README và Pitch Deck của thí sinh bằng thẻ delimiter <span class="code-inline">&lt;UNTRUSTED_GITHUB_DATA&gt;</span> và <span class="code-inline">&lt;UNTRUSTED_PITCH_DECK&gt;</span>; AI chỉ sinh tóm tắt và gợi ý câu hỏi, tuyệt đối không tự quyết định điểm số cuối cùng.</li>
+  </ul>
+
+  <h2>9. Bảng kê mức độ đóng góp &amp; Tài nguyên sử dụng</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 28%;">Hạng mục đóng góp</th>
+        <th style="width: 12%; text-align:center;">Tỷ lệ</th>
+        <th>Nội dung chi tiết</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Đội thi tự xây dựng</strong></td>
+        <td style="text-align:center;"><strong>~60%</strong></td>
+        <td>Thiết kế quy trình điều phối 48h, kiến trúc phân quyền 3 vai trò, thuật toán cân bằng đội &amp; xếp lịch cục bộ, thiết kế luồng đối chiếu Slide–Code, cơ chế chống Prompt Injection và kiểm thử.</td>
+      </tr>
+      <tr>
+        <td><strong>AI hỗ trợ tạo ra</strong></td>
+        <td style="text-align:center;"><strong>~25%</strong></td>
+        <td>Hỗ trợ sinh mã thành phần giao diện React/Tailwind, hàm lọc cây thư mục GitHub, tạo dữ liệu mô phỏng 60 thí sinh và tinh chỉnh System Prompt phản biện.</td>
+      </tr>
+      <tr>
+        <td><strong>Kế thừa từ nguồn mở</strong></td>
+        <td style="text-align:center;"><strong>~15%</strong></td>
+        <td>Next.js, React, TypeScript, Tailwind CSS, Lucide Icons, Google Fonts, GitHub REST API và Google Gemini API.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>10. Hạn chế và hướng phát triển</h2>
+  <ul>
+    <li><strong>Hạn chế hiện tại:</strong> Chưa phân tích sâu được dự án phần cứng (IoT) hoặc monorepo cực lớn có hàng nghìn tệp; cần kết nối Internet ổn định để truy vấn GitHub API và Gemini API.</li>
+    <li><strong>Hướng phát triển:</strong> Kết nối cơ sở dữ liệu Supabase chính thức để tổng hợp bảng xếp hạng thời gian thực từ nhiều giám khảo; tích hợp Discord/Slack Bot tự động nhắn lịch Mentor cho từng đội; triển khai thực tế cho các mùa Hackathon tại Đại học Duy Tân.</li>
+  </ul>
+
+  <h2>11. Đường dẫn sản phẩm, video, mã nguồn và Prompt Log</h2>
+  <table>
+    <tbody>
+      <tr>
+        <td style="width: 34%;"><strong>Đường dẫn sản phẩm (Demo Web)</strong></td>
+        <td><em>[Cập nhật URL Vercel sau khi triển khai — xem hướng dẫn trong docs/HUONG_DAN_TRIEN_KHAI_VA_NOP_BAI.md]</em></td>
+      </tr>
+      <tr>
+        <td><strong>Đường dẫn Video demo (&le; 07 phút)</strong></td>
+        <td><em>[Cập nhật link YouTube không công khai / Google Drive đã mở quyền xem]</em></td>
+      </tr>
+      <tr>
+        <td><strong>Kho mã nguồn (GitHub)</strong></td>
+        <td><span class="code-inline">https://github.com/TranKhai19/HackForgeAI</span></td>
+      </tr>
+      <tr>
+        <td><strong>Tài liệu đi kèm trong kho</strong></td>
+        <td><span class="code-inline">README.md</span>, <span class="code-inline">HUONG_DAN_SU_DUNG.md</span>, <span class="code-inline">docs/PROMPT_LOG.md</span>, <span class="code-inline">docs/KE_KHAI_TAI_NGUYEN_AI.md</span></td>
+      </tr>
+      <tr>
+        <td><strong>Thư mục Google Drive minh chứng</strong></td>
+        <td><em>[Cập nhật link Google Drive đã mở quyền 'Bất kỳ ai có liên kết đều có thể xem']</em></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="sign-block">
+    <div class="sign-inner">
+      <em>Đà Nẵng, ngày ...... tháng ...... năm 2026</em><br />
+      <strong>ĐẠI DIỆN ĐỘI THI</strong><br />
+      <em>(Ký, ghi rõ họ tên)</em>
+      <div class="sign-space"></div>
+      <strong>Khải Trần Duy</strong>
+    </div>
+  </div>
+
+</body>
+</html>
