@@ -85,7 +85,7 @@ SCENES = [
     },
 ]
 
-OUT_DIR = Path(__file__).resolve().parent.parent / "demo_output" / "audio"
+OUT_DIR = Path(__file__).resolve().parent.parent.parent / "handout" / "demo_output" / "audio"
 
 
 def get_duration(file_path: Path) -> float:
@@ -107,11 +107,49 @@ def get_duration(file_path: Path) -> float:
     return float(res.stdout.strip())
 
 
+def is_edge_neural_mp3(file_path: Path) -> bool:
+    if not file_path.exists() or file_path.stat().st_size < 10000:
+        return False
+    try:
+        res = subprocess.run(
+            [
+                "ffprobe",
+                "-v",
+                "error",
+                "-select_streams",
+                "a:0",
+                "-show_entries",
+                "stream=sample_rate",
+                "-of",
+                "default=noprint_wrappers=1:nokey=1",
+                str(file_path),
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        return res.stdout.strip() == "24000"
+    except Exception:
+        return False
+
+
 async def synth_edge_tts(text: str, out_mp3: Path):
     import edge_tts
 
-    communicate = edge_tts.Communicate(text, VOICE, rate=RATE)
-    await communicate.save(str(out_mp3))
+    if is_edge_neural_mp3(out_mp3):
+        return
+    last_err = None
+    for attempt in range(1, 7):
+        try:
+            communicate = edge_tts.Communicate(text, VOICE, rate=RATE)
+            await communicate.save(str(out_mp3))
+            await asyncio.sleep(1.5)
+            return
+        except Exception as err:
+            last_err = err
+            print(f"    [!] Thử lại lần {attempt} cho {out_mp3.name}...")
+            await asyncio.sleep(3.0 * attempt)
+    raise last_err
 
 
 def synth_macos_say(text: str, out_mp3: Path):

@@ -15,11 +15,12 @@ import { execSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.resolve(__dirname, "..");
-const OUT_DIR = path.join(ROOT, "demo_output");
+const WEB_ROOT = path.resolve(__dirname, "..");
+const PROJECT_ROOT = path.resolve(WEB_ROOT, "..");
+const OUT_DIR = path.join(PROJECT_ROOT, "handout", "demo_output");
 const AUDIO_DIR = path.join(OUT_DIR, "audio");
 const VIDEO_DIR = path.join(OUT_DIR, "raw_video");
-const BASE_URL = process.env.DEMO_URL || "http://localhost:3000";
+const BASE_URL = process.env.DEMO_URL || "http://localhost:3008";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -56,7 +57,11 @@ async function main() {
   const timings = loadTimings();
   const byId = Object.fromEntries(timings.map((t) => [t.id, t]));
 
-  const browser = await playwright.chromium.launch({ headless: false });
+  const launchOpts = { headless: true };
+  if (process.env.CHROMIUM_PATH) {
+    launchOpts.executablePath = process.env.CHROMIUM_PATH;
+  }
+  const browser = await playwright.chromium.launch(launchOpts);
   const context = await browser.newContext({
     viewport: { width: 1920, height: 1080 },
     recordVideo: { dir: VIDEO_DIR, size: { width: 1920, height: 1080 } },
@@ -142,7 +147,7 @@ async function main() {
 
   // CẢNH 07: Thí sinh — Cổng riêng & Bảo mật RLS
   console.log("  -> Scene 07: Thí sinh (RLS)");
-  await page.getByRole("button", { name: "Thí sinh" }).click();
+  await page.getByRole("button", { name: "Thí sinh", exact: true }).click();
   await sleep(5000);
   await page.getByRole("button", { name: "Lịch của đội" }).click();
   await sleep(3500);
@@ -162,7 +167,7 @@ async function main() {
   console.log(`[+] Đang ghép video và giọng đọc -> ${finalMp4}`);
 
   execSync(
-    `ffmpeg -y -i "${videoPath}" -i "${audioPath}" -c:v libx264 -preset fast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest "${finalMp4}"`,
+    `ffmpeg -y -i "${videoPath}" -i "${audioPath}" -c:v libx264 -preset fast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest "${finalMp4}"`,
     { stdio: "inherit" }
   );
 

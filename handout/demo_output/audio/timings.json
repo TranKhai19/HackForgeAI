@@ -3,56 +3,56 @@
     "id": "scene_01",
     "title": "Trang chủ & Giới thiệu",
     "startSec": 0.0,
-    "durationSec": 11.19,
-    "endSec": 11.19,
-    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/demo_output/audio/scene_01.mp3"
+    "durationSec": 10.3,
+    "endSec": 10.3,
+    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/handout/demo_output/audio/scene_01.mp3"
   },
   {
     "id": "scene_02",
     "title": "Ban Tổ chức — Bảng điều phối",
-    "startSec": 11.99,
-    "durationSec": 14.48,
-    "endSec": 26.48,
-    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/demo_output/audio/scene_02.mp3"
+    "startSec": 11.1,
+    "durationSec": 13.32,
+    "endSec": 24.42,
+    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/handout/demo_output/audio/scene_02.mp3"
   },
   {
     "id": "scene_03",
     "title": "Ban Tổ chức — Ghép đội AI",
-    "startSec": 27.28,
-    "durationSec": 15.66,
-    "endSec": 42.93,
-    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/demo_output/audio/scene_03.mp3"
+    "startSec": 25.22,
+    "durationSec": 13.25,
+    "endSec": 38.46,
+    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/handout/demo_output/audio/scene_03.mp3"
   },
   {
     "id": "scene_04",
     "title": "Ban Tổ chức — Điều phối lịch & Local Reschedule",
-    "startSec": 43.73,
-    "durationSec": 17.32,
-    "endSec": 61.06,
-    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/demo_output/audio/scene_04.mp3"
+    "startSec": 39.26,
+    "durationSec": 14.69,
+    "endSec": 53.95,
+    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/handout/demo_output/audio/scene_04.mp3"
   },
   {
     "id": "scene_05",
     "title": "BGK & Mentor — AI Judge Copilot",
-    "startSec": 61.86,
-    "durationSec": 16.9,
-    "endSec": 78.75,
-    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/demo_output/audio/scene_05.mp3"
+    "startSec": 54.75,
+    "durationSec": 14.86,
+    "endSec": 69.61,
+    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/handout/demo_output/audio/scene_05.mp3"
   },
   {
     "id": "scene_06",
     "title": "BGK — Chấm điểm & Quét GitHub thật",
-    "startSec": 79.55,
-    "durationSec": 12.76,
-    "endSec": 92.31,
-    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/demo_output/audio/scene_06.mp3"
+    "startSec": 70.41,
+    "durationSec": 10.18,
+    "endSec": 80.58,
+    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/handout/demo_output/audio/scene_06.mp3"
   },
   {
     "id": "scene_07",
     "title": "Thí sinh — Cổng riêng & Bảo mật RLS",
-    "startSec": 93.11,
-    "durationSec": 15.59,
-    "endSec": 108.7,
-    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/demo_output/audio/scene_07.mp3"
+    "startSec": 81.38,
+    "durationSec": 12.94,
+    "endSec": 94.32,
+    "audioFile": "/Users/admin/Desktop/Thi_AI/HackForgeAI/handout/demo_output/audio/scene_07.mp3"
   }
 ]
